@@ -18,4 +18,31 @@
 
   .join-layout{grid-template-columns:3fr 2fr;align-items:start}
   .summary{grid-template-columns:max-content 1fr}
+
+  .discover-card img{transition:transform .4s ease,filter .4s ease}
+  .discover-card img:hover{transform:scale(1.1);filter:saturate(1.4) brightness(1.05)}
+}
+
+/* Discover page: medium screens (641px to 1024px) */
+@media (min-width: 641px) and (max-width: 1024px) {
+  .discover-grid{
+    grid-template-columns:repeat(2,1fr);
+    grid-template-areas:
+      "d1 d1"
+      "d2 d3"
+      "d4 d4"
+      "d5 d6"
+      "d7 d8";
+  }
+}
+
+/* Discover page: large screens (1025px and above) */
+@media (min-width: 1025px) {
+  .discover-grid{
+    grid-template-columns:repeat(4,1fr);
+    grid-template-areas:
+      "d1 d1 d2 d3"
+      "d4 d5 d5 d3"
+      "d6 d7 d7 d8";
+  }
 }

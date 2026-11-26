@@ -9,10 +9,7 @@ fields.forEach((name) => {
 
 const stamp = params.get("timestamp");
 document.querySelector("#out-timestamp").textContent = stamp
-  ? new Date(stamp).toLocaleString("en-US", {
-      dateStyle: "long",
-      timeStyle: "short",
-    })
+  ? new Date(stamp).toLocaleString("en-US", { dateStyle: "long", timeStyle: "short" })
   : "";
 
 if (!params.get("fname")) {
