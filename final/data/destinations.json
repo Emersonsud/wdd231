@@ -1,0 +1,306 @@
+[
+  {
+    "id": "rio-de-janeiro",
+    "name": "Rio de Janeiro",
+    "state": "Rio de Janeiro",
+    "region": "Southeast",
+    "type": "beach",
+    "bestTime": "April to June and September to November",
+    "dailyBudgetUsd": 120,
+    "featured": true,
+    "description": "A coastal city where mountains meet the sea. Beaches, samba, and landmarks like Christ the Redeemer and Sugarloaf Mountain share the same skyline.",
+    "highlights": [
+      "Christ the Redeemer on Corcovado",
+      "Copacabana and Ipanema beaches",
+      "Sugarloaf Mountain cable car"
+    ],
+    "tip": "Visit the big viewpoints early in the morning, when there are fewer clouds and shorter lines.",
+    "image": "images/rio-de-janeiro.webp",
+    "imageAlt": "Aerial view of Christ the Redeemer above Rio de Janeiro and Copacabana beach"
+  },
+  {
+    "id": "sao-paulo",
+    "name": "São Paulo",
+    "state": "São Paulo",
+    "region": "Southeast",
+    "type": "city",
+    "bestTime": "March to May and August to October",
+    "dailyBudgetUsd": 110,
+    "featured": true,
+    "description": "Brazil's largest city and a capital of food, art, and music. It rewards visitors who like museums, markets, and late dinners.",
+    "highlights": [
+      "Avenida Paulista and the MASP art museum",
+      "Mercado Municipal and its famous mortadella sandwich",
+      "The Japanese neighborhood of Liberdade"
+    ],
+    "tip": "Use the metro for most trips, since traffic can be heavy at rush hour.",
+    "image": "images/sao-paulo.webp",
+    "imageAlt": "Downtown São Paulo skyline at sunset with the Altino Arantes building"
+  },
+  {
+    "id": "salvador",
+    "name": "Salvador",
+    "state": "Bahia",
+    "region": "Northeast",
+    "type": "culture",
+    "bestTime": "September to March",
+    "dailyBudgetUsd": 80,
+    "featured": true,
+    "description": "The first capital of colonial Brazil and the heart of Afro-Brazilian culture. Colorful old streets, music, and food with African roots define the city.",
+    "highlights": [
+      "Pelourinho historic center",
+      "Acarajé from street vendors",
+      "The Lacerda Elevator between the lower and upper city"
+    ],
+    "tip": "Explore the old town in daylight and ask your hotel about the best routes at night.",
+    "image": "images/salvador.webp",
+    "imageAlt": "Colorful colonial buildings and a church on a cobblestone street in Pelourinho, Salvador"
+  },
+  {
+    "id": "foz-do-iguacu",
+    "name": "Foz do Iguaçu",
+    "state": "Paraná",
+    "region": "South",
+    "type": "nature",
+    "bestTime": "March to May and August to October",
+    "dailyBudgetUsd": 90,
+    "featured": false,
+    "description": "Home to Iguazu Falls, one of the largest waterfall systems in the world, shared by Brazil and Argentina. The Brazilian side offers wide panoramic views.",
+    "highlights": [
+      "The panoramic walkway in Iguaçu National Park",
+      "The walkway near the Devil's Throat",
+      "Parque das Aves bird park"
+    ],
+    "tip": "Allow a full day for the Brazilian side and check entry rules if you also plan to visit the Argentine side.",
+    "image": "images/foz-do-iguacu.webp",
+    "imageAlt": "Walkway and viewing platform at the Iguaçu Falls"
+  },
+  {
+    "id": "florianopolis",
+    "name": "Florianópolis",
+    "state": "Santa Catarina",
+    "region": "South",
+    "type": "beach",
+    "bestTime": "December to March",
+    "dailyBudgetUsd": 100,
+    "featured": false,
+    "description": "An island city with dozens of beaches, from lively surf spots to quiet coves. It mixes beach life with a growing food scene.",
+    "highlights": [
+      "Joaquina dunes for sandboarding",
+      "Lagoa da Conceição",
+      "Fresh oysters in Ribeirão da Ilha"
+    ],
+    "tip": "Pick one area as your base, because traffic between beaches can be slow in summer.",
+    "image": "images/florianopolis.webp",
+    "imageAlt": "Aerial view of Florianópolis with a bridge over the bay at sunrise"
+  },
+  {
+    "id": "fernando-de-noronha",
+    "name": "Fernando de Noronha",
+    "state": "Pernambuco",
+    "region": "Northeast",
+    "type": "beach",
+    "bestTime": "August to December",
+    "dailyBudgetUsd": 200,
+    "featured": false,
+    "description": "A protected volcanic archipelago in the Atlantic with clear water, sea turtles, and dolphins. The number of visitors is limited to protect the environment.",
+    "highlights": [
+      "Baía do Sancho beach",
+      "Snorkeling and diving with sea turtles",
+      "Spinner dolphins at Baía dos Golfinhos"
+    ],
+    "tip": "Book lodging early and plan for higher prices, since the island is small and remote.",
+    "image": "images/fernando-de-noronha.webp",
+    "imageAlt": "Rocky islets and a turquoise bay with a sandy beach in Fernando de Noronha"
+  },
+  {
+    "id": "paraty",
+    "name": "Paraty",
+    "state": "Rio de Janeiro",
+    "region": "Southeast",
+    "type": "culture",
+    "bestTime": "May to September",
+    "dailyBudgetUsd": 90,
+    "featured": false,
+    "description": "A well-preserved colonial town on the Green Coast, surrounded by islands and rainforest.",
+    "highlights": [
+      "The historic center with cobblestone streets",
+      "Boat trips to nearby islands",
+      "Local cachaça distilleries"
+    ],
+    "tip": "The historic center is made for walking, so leave the car at your lodging.",
+    "image": "images/paraty.webp",
+    "imageAlt": "Colonial houses and a cobblestone street leading down to the bay in Paraty"
+  },
+  {
+    "id": "gramado",
+    "name": "Gramado",
+    "state": "Rio Grande do Sul",
+    "region": "South",
+    "type": "culture",
+    "bestTime": "June to August or the Christmas season",
+    "dailyBudgetUsd": 110,
+    "featured": false,
+    "description": "A mountain town with European-style architecture, chocolate shops, and cool weather. It is popular with Brazilian families in winter.",
+    "highlights": [
+      "Lago Negro park",
+      "Chocolate shops and fondue dinners",
+      "The Natal Luz Christmas festival"
+    ],
+    "tip": "Book early for July and the Christmas season, when the town is at its busiest.",
+    "image": "images/gramado.webp",
+    "imageAlt": "Main street of Gramado with European-style buildings and blue hydrangeas"
+  },
+  {
+    "id": "pantanal",
+    "name": "Pantanal",
+    "state": "Mato Grosso and Mato Grosso do Sul",
+    "region": "Central-West",
+    "type": "nature",
+    "bestTime": "June to September",
+    "dailyBudgetUsd": 130,
+    "featured": false,
+    "description": "The world's largest tropical wetland and one of the best places in South America to see wildlife.",
+    "highlights": [
+      "Jaguar sightings near Porto Jofre",
+      "Caimans, capybaras, and hundreds of bird species",
+      "Boat and horseback safaris"
+    ],
+    "tip": "Book lodges and guides well in advance, since access is limited and trips need planning.",
+    "image": "images/pantanal.webp",
+    "imageAlt": "A capybara in the water with a small bird on its head in the Pantanal"
+  },
+  {
+    "id": "lencois-maranhenses",
+    "name": "Lençóis Maranhenses",
+    "state": "Maranhão",
+    "region": "Northeast",
+    "type": "nature",
+    "bestTime": "June to September",
+    "dailyBudgetUsd": 90,
+    "featured": false,
+    "description": "A national park of white sand dunes filled with clear rain-fed lagoons. The lagoons are fullest in the months after the rainy season.",
+    "highlights": [
+      "Walking among the dune lagoons",
+      "Barreirinhas as a base town",
+      "A boat trip on the Preguiças River"
+    ],
+    "tip": "Go in the months after the rains, when the lagoons are full, and bring sun protection.",
+    "image": "images/lencois-maranhenses.webp",
+    "imageAlt": "Aerial view of white sand dunes and green lagoons in Lençóis Maranhenses"
+  },
+  {
+    "id": "manaus",
+    "name": "Manaus",
+    "state": "Amazonas",
+    "region": "North",
+    "type": "nature",
+    "bestTime": "July to November",
+    "dailyBudgetUsd": 110,
+    "featured": false,
+    "description": "A city in the middle of the Amazon rainforest and the starting point for river and jungle trips.",
+    "highlights": [
+      "The Meeting of the Waters",
+      "The Amazon Theatre opera house",
+      "Jungle lodge stays"
+    ],
+    "tip": "Choose tour operators with local guides and bring light long-sleeved clothing and insect repellent.",
+    "image": "images/manaus.webp",
+    "imageAlt": "The Amazon Theatre opera house in Manaus at sunset"
+  },
+  {
+    "id": "bonito",
+    "name": "Bonito",
+    "state": "Mato Grosso do Sul",
+    "region": "Central-West",
+    "type": "nature",
+    "bestTime": "April to October",
+    "dailyBudgetUsd": 130,
+    "featured": false,
+    "description": "Known for crystal-clear rivers and caves, with snorkeling among freshwater fish.",
+    "highlights": [
+      "Floating snorkel trip on the Sucuri River",
+      "Gruta do Lago Azul cave",
+      "Waterfalls at Estância Mimosa"
+    ],
+    "tip": "Most attractions must be booked through authorized agencies, so reserve your tours ahead of time.",
+    "image": "images/bonito.webp",
+    "imageAlt": "Snorkelers and a boat on a crystal-clear river in Bonito"
+  },
+  {
+    "id": "chapada-diamantina",
+    "name": "Chapada Diamantina",
+    "state": "Bahia",
+    "region": "Northeast",
+    "type": "nature",
+    "bestTime": "May to September",
+    "dailyBudgetUsd": 80,
+    "featured": false,
+    "description": "Plateaus, caves, and waterfalls in the interior of Bahia, popular for hiking.",
+    "highlights": [
+      "The Vale do Pati trek",
+      "Cachoeira da Fumaça waterfall",
+      "The town of Lençóis as a base"
+    ],
+    "tip": "Hire a local guide for longer treks and check trail conditions after heavy rain.",
+    "image": "images/chapada-diamantina.webp",
+    "imageAlt": "Sandstone cliffs and green valleys in Chapada Diamantina at sunset"
+  },
+  {
+    "id": "jericoacoara",
+    "name": "Jericoacoara",
+    "state": "Ceará",
+    "region": "Northeast",
+    "type": "beach",
+    "bestTime": "July to January",
+    "dailyBudgetUsd": 100,
+    "featured": false,
+    "description": "A small beach village surrounded by dunes and lagoons, known for its sunsets and the steady winds that attract kitesurfers.",
+    "highlights": [
+      "Sunset from the big dune",
+      "Lagoa do Paraíso",
+      "Kitesurfing and windsurfing"
+    ],
+    "tip": "The village streets are sand, so pack light and arrange your transfer ahead of time.",
+    "image": "images/jericoacoara.webp",
+    "imageAlt": "A hammock in shallow clear green water next to a palm tree in Jericoacoara"
+  },
+  {
+    "id": "ouro-preto",
+    "name": "Ouro Preto",
+    "state": "Minas Gerais",
+    "region": "Southeast",
+    "type": "culture",
+    "bestTime": "May to September",
+    "dailyBudgetUsd": 80,
+    "featured": false,
+    "description": "A UNESCO World Heritage mining town with baroque churches and steep cobblestone streets.",
+    "highlights": [
+      "Baroque churches covered in gold",
+      "Works by the sculptor Aleijadinho",
+      "Mining museums and old mines"
+    ],
+    "tip": "Wear comfortable shoes, because the streets are steep and uneven.",
+    "image": "images/ouro-preto.webp",
+    "imageAlt": "A baroque church above a cobblestone street and tiled roofs in Ouro Preto"
+  },
+  {
+    "id": "recife-olinda",
+    "name": "Recife and Olinda",
+    "state": "Pernambuco",
+    "region": "Northeast",
+    "type": "culture",
+    "bestTime": "September to February",
+    "dailyBudgetUsd": 80,
+    "featured": false,
+    "description": "Two neighboring cities with lively street culture, colonial churches, and the colorful Carnival of Olinda.",
+    "highlights": [
+      "The historic center of Olinda",
+      "Frevo music and dance",
+      "Boa Viagem beach in Recife"
+    ],
+    "tip": "If you plan to come for Carnival, book your lodging months in advance.",
+    "image": "images/recife-olinda.webp",
+    "imageAlt": "View of Olinda's old town and the Recife skyline under a blue sky"
+  }
+]
