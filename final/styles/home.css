@@ -1,0 +1,39 @@
+/* Home page styles. */
+
+.hero {
+  background-color: var(--mist);
+}
+
+.hero .container {
+  display: grid;
+  gap: 1.5rem;
+  align-items: center;
+}
+
+.hero img {
+  width: 100%;
+  max-width: 28rem;
+  justify-self: center;
+}
+
+.lead {
+  font-size: 1.15rem;
+}
+
+.saved-summary {
+  margin: 1.25rem 0 0;
+  font-weight: 600;
+}
+
+.tips li {
+  margin-bottom: 0.75rem;
+}
+
+@media (min-width: 48rem) {
+  .hero .container {
+    grid-template-columns: 1fr 1fr;
+    gap: 2.5rem;
+    padding-top: 3rem;
+    padding-bottom: 3rem;
+  }
+}

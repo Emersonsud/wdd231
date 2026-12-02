@@ -1,19 +1,16 @@
-/* Discover Brazil: color scheme and typography follow the site plan. */
+/* Discover Brazil: shared styles (color scheme and typography follow the site plan). */
 
 :root {
-  --green: #006b3f;
+  --green: #0a8a17;
   --logo-green: #0a8a17;
   --navy: #002776;
   --yellow: #ffd60a;
   --mist: #e8f3ec;
   --charcoal: #1a1a1a;
   --white: #ffffff;
-
   --font-heading: "Montserrat", "Segoe UI", Arial, sans-serif;
   --font-body: "Open Sans", "Segoe UI", Arial, sans-serif;
 }
-
-/* Base */
 
 * {
   box-sizing: border-box;
@@ -118,12 +115,20 @@ img {
   z-index: 10;
 }
 
-/* Header and navigation */
-
 .site-header {
   background-color: var(--white);
   color: var(--navy);
   border-bottom: 0.4rem solid var(--yellow);
+  position: fixed !important;
+  top: 0;
+  left: 0;
+  right: 0;
+  width: 100%;
+  z-index: 99999 !important;
+
+  background: rgba(255, 255, 255, 0.75);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
 }
 
 .header-inner {
@@ -207,8 +212,6 @@ img {
   display: block;
 }
 
-/* Layout */
-
 .container {
   max-width: 72rem;
   margin: 0 auto;
@@ -233,36 +236,6 @@ img {
 .band p:last-child {
   margin-bottom: 0;
 }
-
-/* Hero */
-
-.hero {
-  background-color: var(--mist);
-}
-
-.hero .container {
-  display: grid;
-  gap: 1.5rem;
-  align-items: center;
-}
-
-.hero img {
-  width: 100%;
-  max-width: 28rem;
-  justify-self: center;
-}
-
-.lead {
-  font-size: 1.15rem;
-}
-
-.hero-actions {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.75rem;
-}
-
-/* Buttons */
 
 .button {
   display: inline-block;
@@ -302,8 +275,6 @@ img {
   border-color: var(--navy);
   color: var(--navy);
 }
-
-/* Cards */
 
 .card-grid {
   display: grid;
@@ -360,82 +331,11 @@ img {
   border-left: 0.4rem solid var(--yellow);
 }
 
-.saved-summary {
-  margin: 1.25rem 0 0;
-  font-weight: 600;
-}
-
-/* Tips and information panels */
-
-.tips li {
-  margin-bottom: 0.75rem;
-}
-
-.info-grid {
-  display: grid;
-  gap: 1.25rem;
-}
-
-.panel {
-  padding: 1.25rem;
-  background-color: var(--mist);
-  border-left: 0.4rem solid var(--green);
-}
-
-.panel h2 {
-  font-size: 1.3rem;
-}
-
-.panel :last-child {
-  margin-bottom: 0;
-}
-
-.phrases {
-  width: 100%;
-  border-collapse: collapse;
-  border: 2px solid var(--green);
-}
-
-.phrases caption {
-  padding: 0.5rem 0;
-  color: var(--navy);
-  font-family: var(--font-heading);
-  font-weight: 600;
-  text-align: left;
-}
-
-.phrases th,
-.phrases td {
-  padding: 0.6rem;
-  border: 1px solid var(--green);
-  text-align: left;
-  vertical-align: top;
-}
-
-.phrases thead th {
-  background-color: var(--mist);
-  color: var(--navy);
-  font-family: var(--font-heading);
-}
-
-/* Filters */
-
-.filters {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 1rem;
-  align-items: flex-end;
-  padding: 1.25rem;
-  background-color: var(--mist);
-  border-left: 0.4rem solid var(--green);
-}
-
 .field {
   flex: 1 1 12rem;
 }
 
-.field label,
-.field legend {
+.field label {
   display: block;
   margin-bottom: 0.3rem;
   color: var(--navy);
@@ -480,107 +380,6 @@ textarea {
   font-weight: 400;
 }
 
-.status {
-  margin: 1.25rem 0 0;
-  font-weight: 600;
-}
-
-/* Modal */
-
-dialog {
-  width: 92%;
-  max-width: 40rem;
-  max-height: 90vh;
-  padding: 0;
-  overflow: auto;
-  background-color: var(--white);
-  border: 4px solid var(--green);
-  border-radius: 8px;
-  color: var(--charcoal);
-}
-
-dialog::backdrop {
-  background-color: rgba(26, 26, 26, 0.7);
-}
-
-.modal-inner {
-  padding: 1.25rem;
-}
-
-.modal-image {
-  width: 100%;
-  margin-bottom: 1rem;
-  border-radius: 4px;
-}
-
-.modal-place {
-  color: var(--green);
-  font-weight: 600;
-}
-
-.tip {
-  padding: 0.75rem 1rem;
-  background-color: var(--mist);
-  border-left: 0.4rem solid var(--yellow);
-}
-
-.modal-actions {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.5rem;
-  margin-top: 1rem;
-}
-
-/* Forms */
-
-.form-grid {
-  display: grid;
-  gap: 1.25rem;
-  max-width: 40rem;
-}
-
-fieldset {
-  min-width: 0;
-  margin: 0;
-  padding: 1rem;
-  border: 2px solid var(--green);
-  border-radius: 4px;
-}
-
-legend {
-  padding: 0 0.4rem;
-  color: var(--navy);
-  font-family: var(--font-heading);
-  font-weight: 600;
-}
-
-.hint {
-  margin: 0.3rem 0 0;
-  font-size: 0.9rem;
-}
-
-.summary {
-  max-width: 40rem;
-  margin: 0 0 1.5rem;
-}
-
-.summary div {
-  padding: 0.75rem 0;
-  border-bottom: 2px solid var(--mist);
-}
-
-.summary dt {
-  color: var(--navy);
-  font-family: var(--font-heading);
-  font-weight: 600;
-}
-
-.summary dd {
-  margin: 0.2rem 0 0;
-}
-
-/* Footer */
-
 .site-footer {
   background-color: var(--white);
   border-top: 0.4rem solid var(--yellow);
@@ -611,7 +410,7 @@ legend {
 }
 
 .site-footer a {
-  color: var(--navy);
+  color: var(--green);
 }
 
 .site-footer a:hover {
@@ -619,14 +418,8 @@ legend {
   text-decoration-thickness: 3px;
 }
 
-/* Larger screens */
-
 @media (min-width: 40rem) {
   .card-grid {
-    grid-template-columns: repeat(2, 1fr);
-  }
-
-  .info-grid {
     grid-template-columns: repeat(2, 1fr);
   }
 }
@@ -660,13 +453,6 @@ legend {
     margin: 0;
   }
 
-  .hero .container {
-    grid-template-columns: 1fr 1fr;
-    gap: 2.5rem;
-    padding-top: 3rem;
-    padding-bottom: 3rem;
-  }
-
   .container {
     padding-top: 2.5rem;
     padding-bottom: 2.5rem;
@@ -677,20 +463,10 @@ legend {
   .card-grid {
     grid-template-columns: repeat(3, 1fr);
   }
-
-  .info-grid {
-    grid-template-columns: repeat(4, 1fr);
-  }
 }
-.site-header {
-  position: fixed !important;
-  top: 0;
-  left: 0;
-  right: 0;
-  width: 100%;
-  z-index: 99999 !important;
 
-  background: rgba(255, 255, 255, 0.75);
-  backdrop-filter: blur(12px);
-  -webkit-backdrop-filter: blur(12px);
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
 }

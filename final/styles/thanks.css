@@ -1,0 +1,21 @@
+/* Form action page styles. */
+
+.summary {
+  max-width: 40rem;
+  margin: 0 0 1.5rem;
+}
+
+.summary div {
+  padding: 0.75rem 0;
+  border-bottom: 2px solid var(--mist);
+}
+
+.summary dt {
+  color: var(--navy);
+  font-family: var(--font-heading);
+  font-weight: 600;
+}
+
+.summary dd {
+  margin: 0.2rem 0 0;
+}

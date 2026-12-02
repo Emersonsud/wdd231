@@ -1,0 +1,86 @@
+/* Plan Your Trip page styles. */
+
+.info-grid {
+  display: grid;
+  gap: 1.25rem;
+}
+
+.panel {
+  padding: 1.25rem;
+  background-color: var(--mist);
+  border-left: 0.4rem solid var(--green);
+}
+
+.panel h2 {
+  font-size: 1.3rem;
+}
+
+.panel :last-child {
+  margin-bottom: 0;
+}
+
+.phrases {
+  width: 100%;
+  border-collapse: collapse;
+  border: 2px solid var(--green);
+}
+
+.phrases caption {
+  padding: 0.5rem 0;
+  color: var(--navy);
+  font-family: var(--font-heading);
+  font-weight: 600;
+  text-align: left;
+}
+
+.phrases th,
+.phrases td {
+  padding: 0.6rem;
+  border: 1px solid var(--green);
+  text-align: left;
+  vertical-align: top;
+}
+
+.phrases thead th {
+  background-color: var(--mist);
+  color: var(--navy);
+  font-family: var(--font-heading);
+}
+
+.form-grid {
+  display: grid;
+  gap: 1.25rem;
+  max-width: 40rem;
+}
+
+fieldset {
+  min-width: 0;
+  margin: 0;
+  padding: 1rem;
+  border: 2px solid var(--green);
+  border-radius: 4px;
+}
+
+legend {
+  padding: 0 0.4rem;
+  color: var(--navy);
+  font-family: var(--font-heading);
+  font-weight: 600;
+}
+
+.hint {
+  margin: 0.3rem 0 0;
+  font-size: 0.9rem;
+}
+
+@media (min-width: 40rem) {
+  .info-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 64rem) {
+  .info-grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
